@@ -1,0 +1,14 @@
+[versions]
+spring-boot = "4.2.0"
+spring-dependency-management = "1.1.7"
+spotless = "8.12.0"
+palantir-java-format = "2.103.0"
+jqwik = "1.9.3"
+
+[libraries]
+jqwik = { module = "net.jqwik:jqwik", version.ref = "jqwik" }
+
+[plugins]
+spring-boot = { id = "org.springframework.boot", version.ref = "spring-boot" }
+spring-dependency-management = { id = "io.spring.dependency-management", version.ref = "spring-dependency-management" }
+spotless = { id = "com.diffplug.spotless", version.ref = "spotless" }
